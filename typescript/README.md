@@ -9,7 +9,7 @@ Roles, scopes and grants as a **Spacetime submodule**. Source: [`src/index.ts`](
 npm install @pogly/spacetimedb-authz spacetimedb
 ```
 
-Use `spacetimedb` 2.13 through 2.17, and keep only one copy of it in your module's dependency tree. With two copies,
+Use `spacetimedb` 2.13 through 2.18, and keep only one copy of it in your module's dependency tree. With two copies,
 `spacetime publish` fails with *"Local module schema inspection failed"*. The package ships compiled JavaScript plus
 its TypeScript source, which is where the types come from.
 
@@ -22,7 +22,7 @@ To work on it from a clone instead, add this folder to your npm workspaces next 
 // package.json at your repo root
 { "private": true, "workspaces": ["spacetimedb-authz/typescript", "my-module"] }
 // my-module/package.json
-{ "dependencies": { "spacetimedb": "2.17.*", "@pogly/spacetimedb-authz": "*" } }
+{ "dependencies": { "spacetimedb": "2.18.*", "@pogly/spacetimedb-authz": "*" } }
 ```
 
 ## Wire it up
